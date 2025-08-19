@@ -43,9 +43,18 @@ Enterprise-grade Python script voor het importeren en valideren van miljardairs 
 - CSV bestand met miljardairs data
 
 ### Installeer Dependencies
+Alle benodigde dependencies zijn geconsolideerd in één bestand:
 ```bash
 pip install -r requirements.txt
 ```
+
+Dependencies omvatten:
+- **Web Framework**: FastAPI, Uvicorn, Python-multipart
+- **Data Processing**: Pandas, Numpy, Pandera
+- **Database**: Supabase client
+- **Record Linkage**: Python Record Linkage Toolkit
+- **Utilities**: Python-dotenv, tqdm
+- **Development**: Pytest, Flake8, Black
 
 ## ⚙️ Configuratie
 
@@ -277,7 +286,9 @@ pip install recordlinkage
 Claude_code7/
 ├── import_advanced.py          # Basis import script
 ├── import_advanced_linkage.py  # Geavanceerd script met record linkage
-├── requirements.txt            # Python dependencies
+├── main.py                    # FastAPI web interface
+├── requirements.txt           # Alle Python dependencies (geconsolideerd)
+├── Procfile                   # Deployment configuratie
 ├── .env                       # Environment variabelen (maak deze aan)
 ├── .gitignore                # Git ignore regels
 ├── README.md                 # Dit bestand
