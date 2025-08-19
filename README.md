@@ -293,35 +293,11 @@ Claude_code7/
 - **Gebruik anon keys** voor client-side applicaties
 - **Valideer data** voor uploaden om injection attacks te voorkomen
 
-## 🤝 Bijdragen
-
-1. Fork de repository
-2. Maak een feature branch
-3. Maak je wijzigingen
-4. Voeg tests toe indien van toepassing
-5. Dien een pull request in
 
 ## 📄 Licentie
 
 Dit project is gelicentieerd onder de MIT License - zie het LICENSE bestand voor details.
 
-## 🙏 Dankbetuigingen
-
-- Gebouwd met [Supabase](https://supabase.com/) - Het open source Firebase alternatief
-- Data validatie aangedreven door [Pandera](https://pandera.readthedocs.io/)
-- CSV processing met [Pandas](https://pandas.pydata.org/)
-- Record linkage met [Python Record Linkage Toolkit](https://recordlinkage.readthedocs.io/)
-- Environment management via [python-dotenv](https://github.com/theskumar/python-dotenv)
-
-## 📊 Prestatie Benchmarks
-
-| Dataset Grootte | Standaard Modus | Service Role Modus | Verbetering |
-|-----------------|-----------------|-------------------|-------------|
-| 1,000 records | 45s | 12s | **73% sneller** |
-| 10,000 records | 8m 30s | 2m 15s | **74% sneller** |
-| 100,000 records | 1h 25m | 22m | **84% sneller** |
-
-*Benchmarks gemeten met 500-record batches op standaard Supabase free tier*
 
 ## 🔍 Record Linkage Algoritme Details
 
