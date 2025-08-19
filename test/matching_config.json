@@ -1,0 +1,39 @@
+{
+  "matching_strategy": "hybrid",
+  "fuzzy_matching": {
+    "enabled": true,
+    "threshold": 85,
+    "review_threshold": 95,
+    "methods": ["ratio", "partial_ratio", "token_sort_ratio"]
+  },
+  "record_linkage": {
+    "enabled": true,
+    "blocking_strategies": ["name_first3", "country", "sorted_neighbourhood"],
+    "comparison_fields": {
+      "name": {"method": "jarowinkler", "threshold": 0.85, "weight": 2.0},
+      "age": {"method": "exact", "weight": 1.0},
+      "country": {"method": "exact", "weight": 1.5},
+      "source": {"method": "levenshtein", "threshold": 0.7, "weight": 0.5},
+      "net_worth": {"method": "numeric", "scale": 50.0, "weight": 1.0}
+    },
+    "match_threshold": 2.5,
+    "review_threshold": 1.75
+  },
+  "deduplication_rules": {
+    "prefer_record_with_more_data": true,
+    "prefer_newer_net_worth": true,
+    "merge_sources": true,
+    "keep_all_names_as_aliases": true
+  },
+  "review_queue": {
+    "save_to_csv": true,
+    "filename": "review_queue_{timestamp}.csv",
+    "include_match_details": true,
+    "auto_approve_above": 3.5
+  },
+  "database": {
+    "batch_size": 500,
+    "use_transactions": true,
+    "create_audit_log": true
+  }
+}
